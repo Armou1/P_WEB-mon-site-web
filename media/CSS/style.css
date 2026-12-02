@@ -1,0 +1,29 @@
+* {
+}
+
+body {
+	margin: 0;
+}
+
+header {
+	position: sticky;
+	background-color: violet;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	height: 100px;
+	width: 100%;
+}
+
+.logo {
+	display: flex;
+	width: 80px;
+	height: 60px;
+	flex: 1;
+}
+
+nav {
+	display: flex;
+	flex: 1;
+}
