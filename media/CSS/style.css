@@ -53,9 +53,10 @@ header {
 
 .logo {
 	width: 80px;
-	height: 60px;
-	object-fit: contain;
-	flex: 0 0 80px;
+	height: auto;
+	background-color: var(--color-text);
+	padding: 5px;
+	border-radius: 8px;
 }
 
 nav ul {
