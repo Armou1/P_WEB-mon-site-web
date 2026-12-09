@@ -1,3 +1,13 @@
+:root {
+	--color-bg: #0d0b14;
+	--color-surface: #1a1328;
+	--color-header: #2a1646;
+	--color-border: #8b5fbf;
+	--color-hover: #b48cf0;
+	--color-text: #e8e6f0;
+	--regular-spacing: 20px;
+}
+
 * {
 	box-sizing: border-box;
 	color: black;
