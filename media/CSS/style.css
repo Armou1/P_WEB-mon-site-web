@@ -37,16 +37,18 @@ img {
 header {
 	position: sticky;
 	top: 0;
-	z-index: 5;
-	background-color: rgb(133, 18, 133);
+	z-index: 2;
+	background-color: var(--color-header);
+	border-bottom: 2px solid var(--color-border);
+	box-shadow: 0 2px 15px var(--color-border);
 	display: flex;
 	justify-content: flex-start;
 	align-items: center;
 	flex-wrap: wrap;
-	gap: 20px;
+	gap: var(--regular-spacing);
 	min-height: 100px;
 	width: 100%;
-	padding: 10px 20px;
+	padding: 10px var(--regular-spacing);
 }
 
 .logo {
