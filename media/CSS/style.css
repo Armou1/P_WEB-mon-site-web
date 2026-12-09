@@ -94,9 +94,10 @@ main {
 }
 
 footer {
-	background-color: aquamarine;
+	background-color: var(--color-header);
+	border-top: 2px solid var(--color-border);
 	min-height: 50px;
-	padding: 10px 20px;
+	padding: 10px var(--regular-spacing);
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
