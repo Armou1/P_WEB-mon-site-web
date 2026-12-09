@@ -70,8 +70,9 @@ nav ul {
 
 .banner {
 	width: 100%;
-	height: clamp(100px, 30vw, 200px);
+	height: clamp(100px, 30vw, 250px);
 	object-fit: cover;
+	object-position: center 40%;
 }
 
 main {
