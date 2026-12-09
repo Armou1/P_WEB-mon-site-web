@@ -72,12 +72,19 @@ nav ul {
 	width: 100%;
 	height: clamp(100px, 30vw, 250px);
 	object-fit: cover;
-	object-position: center 40%;
+	object-position: center 35%;
 }
 
 main {
 	flex: 1;
 	padding: 50px clamp(15px, 8vw, 100px);
+}
+
+.content {
+	background-color: var(--color-surface);
+	border: 1px solid var(--color-border);
+	border-radius: 8px;
+	padding: var(--regular-spacing);
 }
 
 .vanguard {
