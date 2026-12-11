@@ -150,7 +150,17 @@ main {
 	object-fit: cover;
 }
 
+/*Media query pour breakpoint tablette*/
+@media screen and (min-width: 768px) {
+	.build {
+		grid-template-columns: 200px 1fr;
+		align-items: center;
+	}
 
+	.build h2 {
+		grid-column: 1 / -1;
+	}
+}
 
 footer {
 	background-color: var(--color-header);
