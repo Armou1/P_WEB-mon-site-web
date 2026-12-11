@@ -88,6 +88,20 @@ main {
 	background-position: center;
 }
 
+.main-build::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	background-color: rgba(42, 22, 70, 0.50);
+}
+
+.main-build > * {
+	position: relative;
+}
+
 .content {
 	background-color: var(--color-surface);
 	border: 1px solid var(--color-border);
@@ -111,12 +125,32 @@ main {
 
 .build {
 	display: grid;
-	gap: 30px;
+	gap: var(--regular-spacing);
+	background-color: var(--color-header);
+	border: 1px solid var(--color-border);
+	border-radius: 8px;
+	padding: var(--regular-spacing);
+	margin-bottom: 50px;
+}
+
+.build h2, .slot p, .description p {
+    margin: 0;
+}
+
+.description {
+	display: flex;
+	align-items: center;
+	gap: 15px;
 }
 
 .description img {
 	width: 80px;
+	height: 80px;
+	flex: 0 0 80px;
+	object-fit: cover;
 }
+
+
 
 footer {
 	background-color: var(--color-header);
