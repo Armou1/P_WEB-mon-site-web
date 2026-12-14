@@ -95,7 +95,7 @@ main {
 	bottom: 0;
 	left: 0;
 	right: 0;
-	background-color: rgba(42, 22, 70, 0.50);
+	background-color: rgba(42, 22, 70, 0.5);
 }
 
 .main-build > * {
@@ -133,8 +133,19 @@ main {
 	margin-bottom: 50px;
 }
 
-.build h2, .slot p, .description p {
-    margin: 0;
+.build h2 {
+	text-align: center;
+}
+
+.build h2,
+.slot p,
+.description p {
+	margin: 0;
+}
+
+.slot {
+	display: flex;
+	align-items: center;
 }
 
 .description {
@@ -154,11 +165,26 @@ main {
 @media screen and (min-width: 768px) {
 	.build {
 		grid-template-columns: 200px 1fr;
-		align-items: center;
+		gap: 0 var(--regular-spacing);
 	}
 
 	.build h2 {
 		grid-column: 1 / -1;
+		padding-bottom: var(--regular-spacing);
+	}
+
+	.slot,
+	.description {
+		padding: var(--regular-spacing) 0;
+		border-top: 1px solid var(--color-border);
+	}
+
+	.aspects {
+		grid-row: span 2;
+	}
+
+	.fragments {
+		grid-row: span 4;
 	}
 }
 
