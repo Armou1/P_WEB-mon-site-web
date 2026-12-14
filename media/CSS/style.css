@@ -51,7 +51,8 @@ header {
 	padding: 10px var(--regular-spacing);
 }
 
-.logo {
+.logo,
+.vanguard-img {
 	width: 80px;
 	height: auto;
 	background-color: var(--color-text);
@@ -123,7 +124,8 @@ main {
 	height: auto;
 }
 
-.build {
+.build,
+.form {
 	display: grid;
 	gap: var(--regular-spacing);
 	background-color: var(--color-header);
@@ -163,7 +165,8 @@ main {
 
 /*Media query pour breakpoint tablette*/
 @media screen and (min-width: 768px) {
-	.build {
+	.build,
+	.form {
 		grid-template-columns: 200px 1fr;
 		gap: 0 var(--regular-spacing);
 	}
