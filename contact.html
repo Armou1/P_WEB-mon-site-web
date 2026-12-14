@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <link href="media/images/destiny.ico" rel="icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="media/CSS/style.css">
     <title>Contact</title>
 </head>
@@ -30,7 +33,7 @@
     <main>
         <h1>Choose the next build!</h1>
         <form>
-            <fieldset class="content">
+            <fieldset>
                 <div class="form">
                     <label for="nom-id">Character name</label>
                     <input id="nom-id" type="text">
@@ -52,8 +55,8 @@
                 </div>
 
                 <div class="form">
-                    <label for="subclass-id">Sublass</label>
-                    <select name="Sublass" id="subclass-id">
+                    <label for="subclass-id">Subclass</label>
+                    <select name="Subclass" id="subclass-id">
                         <option value="Any" selected>Any</option>
                         <option value="Solar">Solar</option>
                         <option value="Arc">Arc</option>
@@ -65,12 +68,10 @@
 
                 <div class="form">
                     <label for="details-id">Details (Exotic? Stats? Role?)</label>
-                    <textarea rows="4" name="Details" id="details-id">
-                    </textarea>
+                    <textarea rows="4" name="Details" id="details-id"></textarea>
                 </div>
-
-
             </fieldset>
+            <button type="submit">Send</button>
         </form>
     </main>
     <footer>
