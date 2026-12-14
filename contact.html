@@ -28,26 +28,47 @@
         </nav>
     </header>
     <main>
-        <h1>Contact</h1>
+        <h1>Choose the next build!</h1>
         <form>
             <fieldset>
                 <div class="form">
                     <label for="nom-id">Character name</label>
                     <input id="nom-id" type="text">
                 </div>
+
+                <div class="form">
+                    <label for="email-id">Email</label>
+                    <input id="email-id" type="email">
+                </div>
+
                 <div class="form">
                     <label for="class-id">Class</label>
-                    <select name="Class" id="classe-id">
-                        <option value="None" selected>None</option>
+                    <select name="Class" id="class-id">
+                        <option value="Any" selected>Any</option>
                         <option value="Hunter">Hunter</option>
                         <option value="Titan">Titan</option>
                         <option value="Warlock">Warlock</option>
                     </select>
                 </div>
+
                 <div class="form">
-                    <label for="email-id">Email</label>
-                    <input id="email-id" type="email">
+                    <label for="subclass-id">Sublass</label>
+                    <select name="Sublass" id="subclass-id">
+                        <option value="Any" selected>Any</option>
+                        <option value="Solar">Solar</option>
+                        <option value="Arc">Arc</option>
+                        <option value="Void">Void</option>
+                        <option value="Stasis">Stasis</option>
+                        <option value="Prismatic">Prismatic</option>
+                    </select>
                 </div>
+
+                <div class="form">
+                    <label for="details-id">Details (Exotic? Stats? Role?)</label>
+                    <textarea rows="4" name="Details" id="details-id">
+                    </textarea>
+                </div>
+
 
             </fieldset>
         </form>

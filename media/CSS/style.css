@@ -13,12 +13,21 @@
 }
 
 body {
+	font-family: "Rajdhani", sans-serif;
 	margin: 0;
 	min-height: 100vh;
 	display: flex;
 	flex-direction: column;
 	background-color: var(--color-bg);
 	color: var(--color-text);
+}
+
+h1,
+h2,
+h3,
+nav a {
+	text-transform: uppercase;
+	letter-spacing: 2px;
 }
 
 a {
@@ -118,10 +127,28 @@ main {
 	gap: var(--regular-spacing);
 }
 
-.vanguard img {
+.vanguard-card {
+	position: relative;
 	flex: 1 1 150px;
 	max-width: 200px;
+}
+
+.vanguard-card img {
+	display: block;
+	width: 100%;
 	height: auto;
+}
+
+.vanguard-card p {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	margin: 0;
+	padding: 18x;
+	text-align: center;
+	background-color: rgba(26, 19, 40, 0.75);
+	border-top: 1px solid var(--color-border);
 }
 
 .build,
