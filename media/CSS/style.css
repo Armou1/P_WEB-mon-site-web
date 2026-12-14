@@ -152,7 +152,7 @@ main {
 }
 
 .build,
-.form {
+form fieldset {
 	display: grid;
 	gap: var(--regular-spacing);
 	background-color: var(--color-header);
@@ -160,6 +160,11 @@ main {
 	border-radius: 8px;
 	padding: var(--regular-spacing);
 	margin-bottom: 50px;
+}
+
+.form {
+	display: grid;
+	padding: var(--regular-spacing);
 }
 
 .build h2 {
