@@ -127,6 +127,11 @@ main {
 	gap: var(--regular-spacing);
 }
 
+.vanguard h2 {
+	width: 100%;
+	text-align: center;
+}
+
 .vanguard-card {
 	position: relative;
 	flex: 1 1 150px;
