@@ -22,10 +22,7 @@ body {
 	color: var(--color-text);
 }
 
-h1,
-h2,
-h3,
-nav a {
+h1, h2, h3, nav a {
 	text-transform: uppercase;
 	letter-spacing: 2px;
 }
@@ -60,8 +57,7 @@ header {
 	padding: 10px var(--regular-spacing);
 }
 
-.logo,
-.vanguard-img {
+.logo, .vanguard-img {
 	width: 80px;
 	height: auto;
 	background-color: var(--color-text);
@@ -157,9 +153,9 @@ main {
 	border-radius: 0 0 8px 8px;
 }
 
-.build,
-form fieldset {
+.build, form fieldset {
 	display: grid;
+	min-width: 0;
 	gap: var(--regular-spacing);
 	background-color: var(--color-header);
 	border: 1px solid var(--color-border);
@@ -197,9 +193,7 @@ button:hover {
 	text-align: center;
 }
 
-.build h2,
-.slot p,
-.description p {
+.build h2, .slot p, .description p {
 	margin: 0;
 }
 
@@ -234,6 +228,29 @@ button:hover {
 	text-align: justify;
 }
 
+footer {
+	background-color: var(--color-header);
+	border-top: 2px solid var(--color-border);
+	min-height: 50px;
+	padding: 10px var(--regular-spacing);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+footer ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	gap: 30px;
+}
+
+footer a {
+	text-decoration: none;
+}
 
 /*Media query pour breakpoint tablette*/
 @media screen and (min-width: 768px) {
@@ -269,28 +286,4 @@ button:hover {
 	.main-presentation img {
 		max-width: 50%;
 	}
-}
-
-footer {
-	background-color: var(--color-header);
-	border-top: 2px solid var(--color-border);
-	min-height: 50px;
-	padding: 10px var(--regular-spacing);
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	flex-wrap: wrap;
-	gap: 10px;
-}
-
-footer ul {
-	list-style: none;
-	margin: 0;
-	padding: 0;
-	display: flex;
-	gap: 30px;
-}
-
-footer a {
-	text-decoration: none;
 }
