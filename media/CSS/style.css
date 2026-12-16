@@ -22,7 +22,10 @@ body {
 	color: var(--color-text);
 }
 
-h1, h2, h3, nav a {
+h1,
+h2,
+h3,
+nav a {
 	text-transform: uppercase;
 	letter-spacing: 2px;
 }
@@ -57,7 +60,8 @@ header {
 	padding: 10px var(--regular-spacing);
 }
 
-.logo, .vanguard-img {
+.logo,
+.vanguard-img {
 	width: 80px;
 	height: auto;
 	background-color: var(--color-text);
@@ -153,7 +157,8 @@ main {
 	border-radius: 0 0 8px 8px;
 }
 
-.build, form fieldset {
+.build,
+form fieldset {
 	display: grid;
 	min-width: 0;
 	gap: var(--regular-spacing);
@@ -170,7 +175,10 @@ main {
 	padding: var(--regular-spacing);
 }
 
-input, select, textarea, button {
+input,
+select,
+textarea,
+button {
 	font-family: inherit;
 	font-size: 1rem;
 	color: var(--color-text);
@@ -193,7 +201,9 @@ button:hover {
 	text-align: center;
 }
 
-.build h2, .slot p, .description p {
+.build h2,
+.slot p,
+.description p {
 	margin: 0;
 }
 
@@ -204,6 +214,7 @@ button:hover {
 
 .description {
 	display: flex;
+	justify-content: center;
 	align-items: center;
 	gap: 15px;
 }
